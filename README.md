@@ -173,4 +173,14 @@ Ideas for extending this project further:
 - Add CI (GitHub Actions) to run tests and linting on every push
 - Deploy to a cloud service (e.g., Render, AWS, GCP)
 
+---
 
+## 👨‍💻 Author
+
+**Muhammad Talha**  
+Computer Science graduate, UET Lahore  
+
+📫 [Email](mailto:rm.talha2005@gmail.com)  
+🌐 [Portfolio](https://talhashahid.netlify.app)  
+💼 [LinkedIn](https://www.linkedin.com/in/muhammadtaalhaa/)  
+💻 [GitHub](https://github.com/RanaTalha04)
